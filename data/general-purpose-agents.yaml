@@ -42,6 +42,12 @@ agents:
     location: USA
     free_tier: Free to use with multiple open-source models.
 
+  - name: "Orkas"
+    url: "https://orkas.ai/?source=gh_freegenai"
+    description: "Desktop workspace that coordinates specialist AI agents for research, coding and project work."
+    location: "Open Source"
+    free_tier: "Free desktop app and core workspace. Hosted credits, upgrades or usage from connected model providers may cost extra."
+
   - name: Qwen Chat
     url: https://chat.qwen.ai
     description: Alibaba Cloud's free multimodal AI assistant with reasoning, coding, image generation, and web search.
