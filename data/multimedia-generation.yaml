@@ -64,7 +64,7 @@ agents:
     free_tier: Free plan with limited voice generation minutes.
 
   - name: Runway
-    url: https://runwayml.com
+    url: https://runway.com
     description: Advanced AI video and image generation platform for creators, featuring Gen-4 and Gen-4.5 models.
     location: USA
     free_tier: Free plan with 125 one-time credits.
@@ -94,7 +94,7 @@ agents:
     free_tier: Free plan with 10 monthly credits, up to 2 videos per month, and exports with watermark.
     
   - name: Kling AI
-    url: https://klingai.com
+    url: https://kling.ai
     description: Kuaishou's cinematic AI video generator supporting text-to-video and image-to-video with physics-accurate motion and native audio sync.
     location: China
     free_tier: Free plan with 66 credits per day.

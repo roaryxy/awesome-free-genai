@@ -42,12 +42,6 @@ agents:
     location: USA
     free_tier: Free tier includes $200 in compute credits and 5 GB of storage before pay-as-you-go usage.
 
-  - name: DeClaw
-    url: https://declaw.ai/
-    description: Secure Firecracker microVM runtime for AI agents with policy enforcement, guardrails, credential controls, and observability.
-    location: USA
-    free_tier: Includes $300 in free credits for getting started.
-
   - name: E2B
     url: https://e2b.dev/
     description: Secure cloud sandbox platform that gives AI agents isolated computers and tools for code execution and real-world tasks.

@@ -13,7 +13,7 @@ agents:
     free_tier: Free research preview available.
 
   - name: ChatGPT Voice
-    url: https://chat.openai.com
+    url: https://chatgpt.com
     description: OpenAI's real-time voice mode for natural spoken conversations with ChatGPT.
     location: USA
     free_tier: Voice mode available on the free ChatGPT plan.

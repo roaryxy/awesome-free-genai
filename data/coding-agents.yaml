@@ -13,7 +13,7 @@ agents:
     free_tier: Copilot Free with 2,000 code completions and 50 chat messages per month.
 
   - name: Cursor
-    url: https://cursor.sh
+    url: https://cursor.com
     description: AI-first code editor with agentic capabilities for multi-file editing and refactoring.
     location: USA
     free_tier: Free Hobby plan with limited Agent requests and limited Tab completions.
