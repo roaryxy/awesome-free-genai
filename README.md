@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-152-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-150-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -36,7 +36,7 @@
 - 📝 AI coding agent that can autonomously implement features and fix bugs across GitHub repos.
 - 🆓 Copilot Free with 2,000 code completions and 50 chat messages per month.
 
-**[Cursor](https://cursor.sh)** :us:
+**[Cursor](https://cursor.com)** :us:
 - 📝 AI-first code editor with agentic capabilities for multi-file editing and refactoring.
 - 🆓 Free Hobby plan with limited Agent requests and limited Tab completions.
 
@@ -163,7 +163,7 @@
 
 *Versatile AI agents that reason, plan, and execute multi-step tasks across domains.*
 
-**[ChatGPT](https://chat.openai.com)** :us:
+**[ChatGPT](https://chatgpt.com)** :us:
 - 📝 OpenAI's conversational AI assistant powered by GPT models with web browsing, code execution, and image generation.
 - 🆓 Free plan with limited usage.
 
@@ -248,7 +248,7 @@
 - 📝 Voice companion with natural conversational speech that adapts tone and emotion in real time.
 - 🆓 Free research preview available.
 
-**[ChatGPT Voice](https://chat.openai.com)** :us:
+**[ChatGPT Voice](https://chatgpt.com)** :us:
 - 📝 OpenAI's real-time voice mode for natural spoken conversations with ChatGPT.
 - 🆓 Voice mode available on the free ChatGPT plan.
 
@@ -322,10 +322,6 @@
 - 📝 Secure sandbox infrastructure for AI agents with isolated workspaces, code execution, and browser automation in a cloud development environment.
 - 🆓 Free tier includes $200 in compute credits and 5 GB of storage before pay-as-you-go usage.
 
-**[DeClaw](https://declaw.ai/)** :us:
-- 📝 Secure Firecracker microVM runtime for AI agents with policy enforcement, guardrails, credential controls, and observability.
-- 🆓 Includes $300 in free credits for getting started.
-
 **[E2B](https://e2b.dev/)** :us:
 - 📝 Secure cloud sandbox platform that gives AI agents isolated computers and tools for code execution and real-world tasks.
 - 🆓 Free Hobby tier with a one-time $100 of usage credits, up to 1-hour sandbox sessions, and up to 20 concurrently running sandboxes.
@@ -371,7 +367,7 @@
 - 📝 AI-powered full-stack app builder that generates production-ready web applications from natural language descriptions.
 - 🆓 Free plan with 5 daily credits (up to 30/month). Public projects only.
 
-**[v0](https://v0.dev)** :us:
+**[v0](https://v0.app)** :us:
 - 📝 Vercel's AI-powered UI generation tool that creates React components and full pages from text prompts.
 - 🆓 Free plan with $5/month and 7 message/day.
 
@@ -398,10 +394,6 @@
 **[Agentica](https://agentica.symbolica.ai/)** :us:
 - 📝 AI agent that builds AI applications.
 - 🆓 Free tier limited usage.
-
-**[ClackyAI](https://app.clacky.ai/)** :singapore:
-- 📝 AI full-stack app builder with a cloud development environment for generating, editing, and deploying production-ready applications.
-- 🆓 Free tier with limited monthly credits.
 
 **[Orchids](https://www.orchids.app/)** :us:
 - 📝 AI app builder that generates and edits full-stack web, mobile, bot, agent, and extension projects across many languages and frameworks.
@@ -464,7 +456,7 @@
 - 📝 AI voice generator for voiceovers, presentations, and videos with 200+ voices across 20+ languages.
 - 🆓 Free plan with limited voice generation minutes.
 
-**[Runway](https://runwayml.com)** :us:
+**[Runway](https://runway.com)** :us:
 - 📝 Advanced AI video and image generation platform for creators, featuring Gen-4 and Gen-4.5 models.
 - 🆓 Free plan with 125 one-time credits.
 
@@ -484,7 +476,7 @@
 - 📝 AI ad creation platform for generating video ads, image ads, avatar videos, and campaign creatives from product URLs, scripts, and templates.
 - 🆓 Free plan with 10 monthly credits, up to 2 videos per month, and exports with watermark.
 
-**[Kling AI](https://klingai.com)** :cn:
+**[Kling AI](https://kling.ai)** :cn:
 - 📝 Kuaishou's cinematic AI video generator supporting text-to-video and image-to-video with physics-accurate motion and native audio sync.
 - 🆓 Free plan with 66 credits per day.
 
