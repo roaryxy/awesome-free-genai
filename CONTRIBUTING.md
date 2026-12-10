@@ -14,6 +14,9 @@ Thanks for your interest in contributing! This project is community-driven and w
    - `fullstack-agents.yaml` — AI-powered full-stack app generation agents
    - `personal-assistants.yaml` — Cloud-hosted AI personal assistants across messaging platforms
    - `document-ai.yaml` — Document parsing, extraction, and classification platforms
+   - `sandbox-platforms.yaml` — Secure cloud sandboxes and execution environments for AI agents
+   - `multimedia-generation.yaml` — Music, speech, sound effect, and video generation tools
+   - `task-agents.yaml` — Agents that autonomously execute tasks
 
 2. **Add your entry** to the `agents` list in the appropriate YAML file. Follow this schema:
 

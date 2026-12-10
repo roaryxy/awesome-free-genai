@@ -7,7 +7,7 @@ description: Versatile AI agents that reason, plan, and execute multi-step tasks
 
 agents:
   - name: ChatGPT
-    url: https://chat.openai.com
+    url: https://chatgpt.com
     description: OpenAI's conversational AI assistant powered by GPT models with web browsing, code execution, and image generation.
     location: USA
     free_tier: Free plan with limited usage.
