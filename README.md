@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-150-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-152-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -656,6 +656,14 @@
 **[Town](https://www.town.com/)** :us:
 - 📝 Personal AI assistant that learns how you work, then handles email, calendar, meeting briefings, and other busywork across channels.
 - 🆓 Free plan ($0, no credit card) with a personal assistant across every channel, a weekly morning briefing, all integrations, and 30 chat messages per month; includes a 7-day Pro trial.
+
+**[Project AIRI](https://airi.moeru.ai/)** :globe_with_meridians:
+- 📝 Open-source AI companion platform with voice chat, Live2D and VRM avatars, and Discord and Telegram chat, as a web and desktop app.
+- 🆓 Free and open source under the MIT license; bring your own LLM API keys or run local models.
+
+**[Hark](https://hark.com/)** :us:
+- 📝 Personal AI assistant for web, iOS, and Android whose Handoff agent runs a cloud browser to book travel, order food, and sort email.
+- 🆓 Free plan with all features and no ads; paid plans add 2x or 10x usage.
 
 
 ## 📄 Document AI
