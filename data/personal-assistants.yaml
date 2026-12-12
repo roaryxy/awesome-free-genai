@@ -131,3 +131,15 @@ agents:
     description: Personal AI assistant that learns how you work, then handles email, calendar, meeting briefings, and other busywork across channels.
     location: USA
     free_tier: Free plan ($0, no credit card) with a personal assistant across every channel, a weekly morning briefing, all integrations, and 30 chat messages per month; includes a 7-day Pro trial.
+
+  - name: Project AIRI
+    url: https://airi.moeru.ai/
+    description: Open-source AI companion platform with voice chat, Live2D and VRM avatars, and Discord and Telegram chat, as a web and desktop app.
+    location: Open Source
+    free_tier: Free and open source under the MIT license; bring your own LLM API keys or run local models.
+
+  - name: Hark
+    url: https://hark.com/
+    description: Personal AI assistant for web, iOS, and Android whose Handoff agent runs a cloud browser to book travel, order food, and sort email.
+    location: USA
+    free_tier: Free plan with all features and no ads; paid plans add 2x or 10x usage.
