@@ -143,3 +143,15 @@ agents:
     description: Personal AI assistant for web, iOS, and Android whose Handoff agent runs a cloud browser to book travel, order food, and sort email.
     location: USA
     free_tier: Free plan with all features and no ads; paid plans add 2x or 10x usage.
+
+  - name: Today AI
+    url: https://today.ai/
+    description: Personal AI assistant app with persistent memory of your routines, contacts, and goals that completes tasks and acts proactively.
+    location: USA
+    free_tier: Free plan with limited usage.
+
+  - name: Pickle
+    url: https://pickle.com/
+    description: Personal AI agent app that takes instructions by message and makes phone calls, orders, and bookings on your behalf.
+    location: USA
+    free_tier: Free plan with a daily usage limit.
