@@ -65,3 +65,9 @@ agents:
     description: AI research platform for deep research, literature discovery, and research report generation.
     location: China
     free_tier: Free web access with account-based usage limits.
+
+  - name: Health Vietnam
+    url: https://github.com/healthvietnam/healthvietnam.com
+    description: Multilingual public-health reference platform offering clinical calculators, reusable SKILL.md agent skills, and a zero-auth read-only Remote MCP endpoint for informational health research.
+    location: Vietnam
+    free_tier: 100% free and open-access web tools, 5 CC-BY-4.0 agent skills, and stateless Remote MCP access with no login or API key.
