@@ -65,3 +65,9 @@ agents:
     description: AI research platform for deep research, literature discovery, and research report generation.
     location: China
     free_tier: Free web access with account-based usage limits.
+
+  - name: Bohrium
+    url: https://www.bohrium.com/
+    description: AI-for-science research platform from DP Technology with literature search, deep research, a knowledge base, and an AI mentor.
+    location: China
+    free_tier: Free plan with daily credits for literature search, knowledge base, and journals; no credit card required.

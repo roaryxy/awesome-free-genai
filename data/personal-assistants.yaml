@@ -155,3 +155,15 @@ agents:
     description: Personal AI agent app that takes instructions by message and makes phone calls, orders, and bookings on your behalf.
     location: USA
     free_tier: Free plan with a daily usage limit.
+
+  - name: Pally
+    url: https://pally.com/
+    description: Personal AI assistant you text on iMessage, WhatsApp, or Telegram to handle bookings, calls, reminders, and connected apps.
+    location: USA
+    free_tier: Free plan with almost unlimited usage, all app connections, unlimited automations, and no credit card required.
+
+  - name: Gemini Agent
+    url: https://gemini.google.com/agent
+    description: Google's proactive assistant that runs background tasks across Gmail, Calendar, and Drive in one ongoing conversation.
+    location: USA
+    free_tier: Free for users 18 and older with personal Google accounts in the US, Canada, Australia, and South Korea, with usage limits.

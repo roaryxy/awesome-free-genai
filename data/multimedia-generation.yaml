@@ -57,6 +57,12 @@ agents:
     location: USA
     free_tier: Free accounts receive an introductory allocation of creative energy and a daily refresh thereafter.
 
+  - name: Fish Audio
+    url: https://fish.audio/
+    description: AI voice platform for text-to-speech, voice cloning, speech-to-text, and voice agents in many languages.
+    location: USA
+    free_tier: Free plan with 8,000 credits per month (about 7 minutes of audio) for personal, non-commercial use; no credit card required.
+
   - name: Murf AI
     url: https://murf.ai
     description: AI voice generator for voiceovers, presentations, and videos with 200+ voices across 20+ languages.
