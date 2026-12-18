@@ -95,3 +95,9 @@ agents:
     description: Firecracker microVM sandbox infrastructure for AI agents with programmatic execution, tools, and document-processing APIs.
     location: USA
     free_tier: Free plan includes 2 concurrent sandboxes with 1 core, 1 GB RAM, 10 GB disk, and sessions up to 2 hours.
+
+  - name: Luxor
+    url: https://luxor.ai/
+    description: Agent cloud with Linux sandboxes for AI agents and untrusted code, GitHub Actions runners, and automated pull request review.
+    location: USA
+    free_tier: Starter plan with no monthly fee and $100 in free credit once you add a card.

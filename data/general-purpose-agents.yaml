@@ -119,3 +119,9 @@ agents:
     description: AWS agentic AI assistant for chat, in-depth research, documents, web apps, and flows that automate repetitive tasks, on desktop and web.
     location: USA
     free_tier: Free plan for 1 user with 1 GB of index storage; new customers also get a 30-day trial with no credit card.
+
+  - name: Compose AI
+    url: https://www.compose.ai/
+    description: AI writing assistant as a Chrome extension that drafts text and autocompletes sentences as you type across web apps.
+    location: USA
+    free_tier: Free plan with monthly limits on AI-generated words; a premium plan adds more usage.

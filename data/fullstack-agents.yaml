@@ -74,3 +74,9 @@ agents:
     description: AI app builder that turns prompts into full mobile apps, websites, tools, and products with built-in database, publishing, AI integrations, and code generation.
     location: USA
     free_tier: Free plan with 3K monthly credits, daily credits up to 10K per month, chat and generation, publishing, and AI integrations.
+
+  - name: Converge AI
+    url: https://converge.ai/
+    description: AI platform with one shared credit pool for Enter Pro (app and website builder), Framia Pro (ad and video studio), and agent workspaces.
+    location: USA
+    free_tier: Free credits on signup plus daily check-in credits.
