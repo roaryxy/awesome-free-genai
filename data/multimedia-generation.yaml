@@ -236,3 +236,9 @@ agents:
     description: Identity-preserving AI photo studio that trains a personalized model from your photos to generate studio-quality portraits and realistic scene edits.
     location: USA
     free_tier: Free plan with 40 credits per month.
+
+  - name: Magic Hour
+    url: https://magichour.ai/
+    description: Browser-based AI video, image, and audio creation platform for creators and teams, with text-to-video, image-to-video, lip sync, and an API.
+    location: USA
+    free_tier: Free account with 300 signup credits plus up to 7 daily 100-credit claims and selected no-signup tools; no credit card required.
