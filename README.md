@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-164-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-165-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -455,6 +455,10 @@
 **[Treblo](https://treblo.com/)** :us:
 - 📝 AI music generation platform for creating songs from prompts with unlimited free generation on the latest model.
 - 🆓 Free plan with unlimited songs and no usage restrictions on generated music.
+
+**[MartLLM](https://martllm.com)** :us:
+- 📝 API and MCP server for image, video, speech, music and chat models, quoting a hard per-call price ceiling before it runs.
+- 🆓 Free credit with your first API key, then prepaid pay-as-you-go from $5.
 
 **[Mureka](https://mureka.ai/)** :us:
 - 📝 AI music generator for creating original songs, beats, and soundtracks from prompts and reference audio.

@@ -27,6 +27,12 @@ agents:
     location: USA
     free_tier: Free plan with unlimited songs and no usage restrictions on generated music.
 
+  - name: MartLLM
+    url: https://martllm.com
+    description: API and MCP server for image, video, speech, music and chat models, quoting a hard per-call price ceiling before it runs.
+    location: USA
+    free_tier: Free credit with your first API key, then prepaid pay-as-you-go from $5.
+
   - name: Mureka
     url: https://mureka.ai/
     description: AI music generator for creating original songs, beats, and soundtracks from prompts and reference audio.
