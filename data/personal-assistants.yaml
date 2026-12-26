@@ -173,3 +173,9 @@ agents:
     description: AI assistant for small businesses that you text to handle daily briefings, lead replies, follow-ups, reminders, and invoices.
     location: USA
     free_tier: Free plan with 1,000 credits per month via text, iMessage, WhatsApp, or browser; no credit card required.
+
+  - name: Twin
+    url: https://twin.so/
+    description: Personal AI assistant that handles everyday chores such as sorting email, booking trains and tables, and comparing quotes.
+    location: France
+    free_tier: Free plan with limited usage.

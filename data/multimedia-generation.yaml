@@ -236,3 +236,9 @@ agents:
     description: Identity-preserving AI photo studio that trains a personalized model from your photos to generate studio-quality portraits and realistic scene edits.
     location: USA
     free_tier: Free plan with 40 credits per month.
+
+  - name: Recraft
+    url: https://www.recraft.ai/
+    description: AI image generation platform for designers that creates images, editable vector graphics, and mockups, with custom styles from uploaded images.
+    location: USA
+    free_tier: Free plan with daily credits; images are public and not licensed for commercial use.
