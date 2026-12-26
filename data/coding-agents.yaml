@@ -47,3 +47,9 @@ agents:
     description: Terminal coding agent powered by Muse Spark 1.2 with persistent background agents for repository-scale tasks.
     location: USA
     free_tier: New Meta Model API accounts include $20 in free credits.
+
+  - name: Freebuff
+    url: https://freebuff.com/
+    description: Ad-supported coding agent for desktop, terminal, and browser, with a personal assistant and a chat tool for docs and decks.
+    location: USA
+    free_tier: Free plan with ad-funded usage and no credit card or API key required; fair-use limits apply.
