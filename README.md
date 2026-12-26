@@ -1,7 +1,7 @@
 # Awesome Free GenAI
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Tools](https://img.shields.io/badge/Tools-164-blueviolet)
+![Tools](https://img.shields.io/badge/Tools-167-blueviolet)
 [![Build & Deploy](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/roaryxy/awesome-free-genai/actions/workflows/build-and-deploy.yml)
 
 > A curated list of generative AI agents, applications, and infrastructure with free tiers.
@@ -59,6 +59,10 @@
 **[Muse Code](https://developer.meta.com/ai/products/muse-code/)** :us:
 - 📝 Terminal coding agent powered by Muse Spark 1.2 with persistent background agents for repository-scale tasks.
 - 🆓 New Meta Model API accounts include $20 in free credits.
+
+**[Freebuff](https://freebuff.com/)** :us:
+- 📝 Ad-supported coding agent for desktop, terminal, and browser, with a personal assistant and a chat tool for docs and decks.
+- 🆓 Free plan with ad-funded usage and no credit card or API key required; fair-use limits apply.
 
 
 ## 🔍 Research Agents
@@ -596,6 +600,10 @@
 - 📝 Identity-preserving AI photo studio that trains a personalized model from your photos to generate studio-quality portraits and realistic scene edits.
 - 🆓 Free plan with 40 credits per month.
 
+**[Recraft](https://www.recraft.ai/)** :us:
+- 📝 AI image generation platform for designers that creates images, editable vector graphics, and mockups, with custom styles from uploaded images.
+- 🆓 Free plan with daily credits; images are public and not licensed for commercial use.
+
 
 ## 🧑‍💼 Personal Assistants
 
@@ -712,6 +720,10 @@
 **[MyCo](https://myco.com/)** :us:
 - 📝 AI assistant for small businesses that you text to handle daily briefings, lead replies, follow-ups, reminders, and invoices.
 - 🆓 Free plan with 1,000 credits per month via text, iMessage, WhatsApp, or browser; no credit card required.
+
+**[Twin](https://twin.so/)** :fr:
+- 📝 Personal AI assistant that handles everyday chores such as sorting email, booking trains and tables, and comparing quotes.
+- 🆓 Free plan with limited usage.
 
 
 ## 📄 Document AI
